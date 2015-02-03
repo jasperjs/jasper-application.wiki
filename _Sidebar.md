@@ -1,6 +1,7 @@
 ### Navigation
 
-* [[Home]]
+* [[Application structure]]
+* [[Parts]]
   * [[Areas]]
   * [[Components]]
   * [[Decorators]]
