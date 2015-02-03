@@ -2,9 +2,9 @@ Jasper is a tiny framework that wraps AngularJS to provide component based princ
 
 Jasper hides from your application following depricated AngularJS api:
 
-1. Directive definition object
+1. directive definition object
 2. $scope
-3. Controllers
+3. controllers
 4. jqLite
 5. modules
 
