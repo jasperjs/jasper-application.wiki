@@ -1,7 +1,7 @@
 ### Navigation
 
 * [[Application structure]]
-* [[Parts]]
+* [[Application|Jasper application]]
   * [[Areas]]
   * [[Components]]
   * [[Decorators]]
