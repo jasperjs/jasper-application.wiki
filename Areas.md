@@ -20,7 +20,7 @@ This command create an area in your `app` folder. In the project tree, area - is
 
 ## Area configuration
 
-`_area.json` specify some area properties:
+`_area.json` specifies some area properties:
 
 ``` json
 {
