@@ -221,6 +221,8 @@ You can modify your controller properties and this changes will reflect to the v
 </div>
 ```
 
+Where `<order-info>` it's another component. So your application is assembled from multiple components.
+
 ### Stylesheets
 
 // TOOD
