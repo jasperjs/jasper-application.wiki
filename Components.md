@@ -183,7 +183,9 @@ Controller instance avaliable in template as `vm` property.
 
 ### Component's template
 
-Template determines the appearance of your component. Template represents as HTML file. In your template you can access to the controller using `vm` property. For instance:
+Template determines the appearance of your component. Template represents as HTML file. You can use any html processors (like jade), but `templateFile` must reference HTML template.
+
+In your template you can access to the controller using `vm` property. For instance:
 
 **Controller**
 
@@ -213,7 +215,7 @@ The result:
 </p>
 ```
 
-You can modify your controller properties and this changes will reflect to the view. Also you can use another components in your template:
+If you modify your controller properties and this changes will reflect to the view. Also you can use another components in your template:
 
 ``` html
 <div>
@@ -225,4 +227,6 @@ Where `<order-info>` it's another component. So your application is assembled fr
 
 ### Stylesheets
 
-// TOOD
+To make sure that your component looks properly at different application contexts you need to create specific component styles. Component CSS file should contains styles for HTML nodes defined in template. That is, the styles should not affect on element of other components.
+
+All styles of components will be referenced to the `index.html` page at build time.
