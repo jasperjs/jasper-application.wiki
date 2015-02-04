@@ -1,6 +1,4 @@
-# Areas
-
-Areas allows you to separate your large javascript application into parts, that can be async loaded at runtime (see [[Packaging application]] for more details). Due package process, task split all javascript code into seperate js-files (one file per area).
+*Areas* allows you to separate your large javascript application into parts, that can be async loaded at runtime (see [[Packaging application]] for more details). Due package process, task split all javascript code into seperate js-files (one file per area).
 
 Each area should represent single feature/functionality of the application.
 
