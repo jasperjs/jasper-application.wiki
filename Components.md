@@ -52,7 +52,7 @@ In application project component represents as folder
 
 - `_definition.json` - file that store component configuration
 - `component-name.html` - template for component
-- 'ComponentName.ts` - typescript class with with component behaviour
+- `ComponentName.ts` - typescript class with with component behaviour
 - `component-name.css` - stylesheets for the component
 
 Thus each component has all necessary to be reused in any part of your application.
