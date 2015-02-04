@@ -7,7 +7,9 @@
     * [type](#type) 
     * [ctor](#ctor) 
     * [attributes](#attributes) 
-  * [Code-behind](#code-behind) 
+    * [transclude](#transclude) 
+    * [require](#require) 
+  * [Component's controller](#components-controller) 
   * [Template](#template) 
   * [Stylesheets](#stylesheets) 
 
@@ -81,29 +83,107 @@ Specifies a type of jasper application parts. For components it always `componen
 
 #### ctor
 
-Specifies a contructor of the component's code-behind. If undefined - component will without logic (for encapsulating template only)
+Specifies a contructor of the component's controller. If undefined - component will without logic (for encapsulating template only)
 
 #### attributes
 
-Specifies component external interface (works over [AngularJS isolate scope bindings](https://docs.angularjs.org/guide/directive)).
+Specifies component external interface (works over [AngularJS isolate scope bindings](https://docs.angularjs.org/guide/directive)). Attributes is a way to customize component properties.
 
-It's a space separated string, each word specify an attribute name of component. Value of each attribute binds to component's code-behind class instance.
+It's a space separated string, each word specify an attribute name of component tag. Value of each attribute binds to property of component class instance.
 
 There are three attribute binding:
 
-1. Bind as expression result (angularjs '=' binding) - by default.
+1. Bind as expression result (angularjs '=' binding) - by default. Expression passed to the attribute evaluates, and result of that will pased to component property.
 2. Bind as plain text (angularjs '@' binding). Specify `:text` after attribute name. For instance `attributes="heading:text"`.
 3. Bind as expression (angularjs '&' binding).  Specify `:expr` after attribute name. Uses for creating component event model. For instance `attributes="on-click:expr"`.
 
-All attributes will be binded to the component's code-behind as public properties.
+#### template
 
-### Code-behind
+Specifies inline template of the component.
 
-// TOOD
+#### transclude
+
+The same as Angular's transclude property. Transcludes the content of component.
+
+#### require
+
+Mark component as required of another component. Almost the same as Angular's 'require' property.
+
+### Component's controller
+
+Controller allows you to create component logic in imperative style. Controller in jasper application represents as class. Instance of this class creates on every component usage in DOM. For instance:
+
+``` typescript
+module spa.shop.components {
+
+    export class OrderList {
+        // inject services to the component
+        static $inject = ['OrderService', '$globalEvents'];
+
+        items: models.OrderItem[] = [];
+        private subscription: jasper.core.ISubscription;
+
+        constructor(private orderService: services.IOrderService, private globalEvents: jasper.core.IGlobalEventsService) {
+        }
+        // component public method
+        setItems() {
+            this.orderService.getAllItems().then(items => {
+                this.items = items;
+            });
+        }
+        // invokes by jasper, when components associates with DOM element and ready to work
+        initializeComponent() {
+            this.setItems();
+            // subscribe on global application event
+            this.subscription = this.globalEvents.subscribe('orderItemsChanged', () => {
+                this.setItems();
+            });
+        }
+        // invokes by jasper, when components removes from DOM
+        destroyComponent() {
+            this.subscription.remove();
+        }
+    }
+}
+```
+
+Controller may have the following public method to handle own lifetime:
+
+#### initializeComponent
+
+Jasper invokes this method when all controller's attribute bindings are done. You can place any component initialize logic here
+
+#### destroyComponent
+
+Jasper invokes this method when component removes from the DOM. You may place any cleanup code here.
+
+#### link
+
+Jasper invokes this method when component associate with specific HTML element. If you would like to get HTMLElement reference, you can make it in this method:
+
+``` typescript
+module spa.shop.components {
+
+    export class OrderList {
+        /**
+         * Jasper invoke this method, during angular's link phase - when component associates with
+         * own html DOM element
+         *
+         * @element - html element
+         * @components - array or single components, that will be required by 'require' property of component definition
+         */
+        link(element: HTMLElement, components: any){
+          // place your logic here
+        }
+    }
+}
+```
+
+Controller instance avaliable in template as `vm` property.
 
 ### Template
 
-// TOOD
+//TODO
 
 ### Stylesheets
 
