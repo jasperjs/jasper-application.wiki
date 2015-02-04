@@ -1,5 +1,3 @@
-# Components
-
 * [Overview](#overview) 
 * [Structure of the component folder](#structure-of-the-component-folder) 
   * [Configuration](#configuration) 
