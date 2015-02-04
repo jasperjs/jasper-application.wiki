@@ -15,7 +15,7 @@
 
 ## Overview
 
-*Component* - it's a reusable block of your application. Components allows you to extend html markup with your own HTML elements.
+*Component* - it's a reusable block of your application. Components allows you to extend html markup with your own HTML elements. Components allows you to encapsulate your markup, logic, styles and reuse it in any part of your application.
 
 For instance your page markup may be following:
 
@@ -25,7 +25,7 @@ For instance your page markup may be following:
 </order-list>
 ```
 
-`order-list` and `order-list-item` - is a *components*. When you want to extend your markup - you need to create component.
+`order-list` and `order-list-item` - is a *components*. When you want to extend your markup - you need to create component. Using components in your templates - makes your view layer more declarative and clear.
 
 To create component type:
 
