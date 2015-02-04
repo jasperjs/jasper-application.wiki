@@ -1,5 +1,3 @@
-# Decorators
-
 * [Overview](#overview)
 * [Configuration](#configuration)
 * [Controller](#controller)
