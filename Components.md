@@ -10,7 +10,7 @@
     * [transclude](#transclude) 
     * [require](#require) 
   * [Component's controller](#components-controller) 
-  * [Template](#template) 
+  * [Component's template](#components-template) 
   * [Stylesheets](#stylesheets) 
 
 ## Overview
@@ -181,9 +181,45 @@ module spa.shop.components {
 
 Controller instance avaliable in template as `vm` property.
 
-### Template
+### Component's template
 
-//TODO
+Template determines the appearance of your component. Template represents as HTML file. In your template you can access to the controller using `vm` property. For instance:
+
+**Controller**
+
+``` typescript
+module spa.shop.components {
+    export class OrderList {
+
+       someProperty: string = 'hello world!';       
+
+    }
+}
+```
+
+Template:
+
+``` html
+<p>
+  {{ vm.someProperty }}
+</p>
+```
+
+The result:
+
+``` html
+<p>
+   hello world!
+</p>
+```
+
+You can modify your controller properties and this changes will reflect to the view. Also you can use another components in your template:
+
+``` html
+<div>
+   <order-info for="order" ng-repeat="order in vm.orders"></order-info>
+</div>
+```
 
 ### Stylesheets
 
