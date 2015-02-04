@@ -1,15 +1,15 @@
 # Components
 
-* [Overview](#user-content-overview) 
-* [Structure of the component folder](#user-content-structure-of-the-component-folder) 
-  * [Configuration](#user-content-configuration) 
-    * [templateFile](#user-content-templatefile) 
-    * [type](#user-content-type) 
-    * [ctor](#user-content-ctor) 
-    * [attributes](#user-content-attributes) 
-  * [Code-behind](#user-content-code-behind) 
-  * [Template](#user-content-template) 
-  * [Stylesheets](#user-content-stylesheets) 
+* [Overview](#overview) 
+* [Structure of the component folder](#structure-of-the-component-folder) 
+  * [Configuration](#configuration) 
+    * [templateFile](#templatefile) 
+    * [type](#type) 
+    * [ctor](#ctor) 
+    * [attributes](#attributes) 
+  * [Code-behind](#code-behind) 
+  * [Template](#template) 
+  * [Stylesheets](#stylesheets) 
 
 ## Overview
 
