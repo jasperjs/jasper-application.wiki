@@ -1,4 +1,4 @@
-Jasper is a tiny framework that wraps AngularJS to provide component based principle for creating rich javascript application.
+Jasper is a tiny framework that wraps AngularJS to provide component based principle for creating rich javascript applications.
 
 Jasper hides from your application following depricated AngularJS api:
 
