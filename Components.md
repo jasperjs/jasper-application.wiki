@@ -63,7 +63,7 @@ Each component need to be configured. `_definition.json` contains a JSON configu
 {
   "templateFile": "catalog-sets.html",
   "type": "component",
-  "ctor": "app.shop.components.CatalogSets",
+  "ctrl": "app.shop.components.CatalogSets",
   "attributes": "category filters",
 
   /* other properties */
