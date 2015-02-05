@@ -43,6 +43,6 @@ Main Jasper application components are
 
 [[Read more about pages|Pages]]
 
-**Area** - is a subset of your application, which can be loaded asynchronously due runtime. Areas allows you to aplit large javascript-application and load different parts on demand.
+**Area** - is a subset of the components above, which can be loaded asynchronously due runtime. Areas allows you to split large javascript-application into parts and load them on demand.
 
 [[Read more about areas|Areas]]
