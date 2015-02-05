@@ -1,11 +1,12 @@
 ### Navigation
 
 * [[Application structure]]
-* [[Application|Jasper application]]
   * [[Areas]]
   * [[Components]]
   * [[Decorators]]
   * [[Services]]
   * [[Filters]]
   * [[Pages]]
+* [[Debugging application]]
 * [[Packaging application]]
+* [[Roadmap]]
