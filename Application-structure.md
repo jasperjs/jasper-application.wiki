@@ -18,7 +18,7 @@ Main Jasper application components are
 
 [[Read more about components|Components]]
 
-**Decorator component** - custom HTML attribute to add functionality to an existing HTML element. For instance it may be attribute that select 'input' value, when user setup focus:
+**Decorator component** - custom HTML attribute to add functionality to an existing HTML element. For instance it may be attribute that select text in 'input', when user focus the field:
 
 ``` html
 <input type="text" select-on-focus />
