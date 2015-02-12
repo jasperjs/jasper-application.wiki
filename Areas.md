@@ -29,9 +29,12 @@ This command create an area in your `app` folder. In the project tree, area - is
 
 ### name
 
+**Type**: String
+
 Specify area name. If undefined - area name is a parent folder name.
 
 ### dependencies
+**Type**: String[]
 
 Areas can have a relationship between other areas. This property specifies an array of other area names, which should be loaded before this area. 
 
@@ -41,4 +44,14 @@ Specify empty array if your area has no depedencies of other areas.
 
 ### scripts
 
+**Type**: String[]
+**Default value**: []
+
 Array of additional scripts, which must be included to the area
+
+### bootstrap
+
+**Type**: Boolean
+**Default value**: false
+
+Specify that area's scripts and template must be placed to bootstrap script (_base.min.js) during [[packaging  process|Packaging application]]
