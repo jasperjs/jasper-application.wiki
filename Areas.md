@@ -38,3 +38,7 @@ Areas can have a relationship between other areas. This property specifies an ar
 For instance, if you are using `ServiceA` (from `AreaA`) as dependency of `ServiceB` (from `AreaB`) - you need to mark dependencies as `[ "AreaA" ]` of `AreaB` in `_area.json` configuration file, because to create ServiceB instance Jasper need to ensure, that AreaA (with ServiceA) allready loaded.
 
 Specify empty array if your area has no depedencies of other areas.
+
+### scripts
+
+Array of additional scripts, which must be included to the area
