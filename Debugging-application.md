@@ -17,3 +17,7 @@ Select DOM node and type in console:
 ``` shell
 angular.element($0).scope().vm
 ```
+
+Also you can navigate to component's controller to debug them:
+
+![Debug in Chrome dev tools](https://github.com/jasperjs/wiki-assets/blob/master/images/chrome_debugging.png)
