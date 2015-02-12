@@ -55,3 +55,7 @@ Array of additional scripts, which must be included to the area
 **Default value**: false
 
 Specify that area's scripts and template must be placed to bootstrap script (_base.min.js) during [[packaging  process|Packaging application]]
+
+## Areas in application
+
+TODO
