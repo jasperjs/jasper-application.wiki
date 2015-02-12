@@ -8,5 +8,6 @@
   * [[Filters]]
   * [[Pages]]
 * [[Debugging application]]
+* [[Testing application]]
 * [[Packaging application]]
 * [[Roadmap]]
