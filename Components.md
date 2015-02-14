@@ -3,7 +3,7 @@
   * [Configuration](#configuration) 
     * [templateFile](#templatefile) 
     * [type](#type) 
-    * [ctor](#ctor) 
+    * [ctrl](#ctor) 
     * [attributes](#attributes) 
     * [transclude](#transclude) 
     * [require](#require) 
@@ -79,9 +79,9 @@ Each component must have a template file. The content of this template will rend
 
 Specifies a type of jasper application parts. For components it always `component`.
 
-#### ctor
+#### ctrl
 
-Specifies a contructor of the component's controller. If undefined - component will without logic (for encapsulating template only)
+Specifies a controller of the component. If undefined - component will without logic, just template.
 
 #### attributes
 
