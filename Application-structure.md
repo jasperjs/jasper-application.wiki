@@ -4,7 +4,7 @@ Jasper hides from your application following depricated AngularJS api:
 
 1. directive definition object
 2. $scope
-3. controllers
+3. ng-controller, ng-include...
 4. jqLite
 5. modules
 
