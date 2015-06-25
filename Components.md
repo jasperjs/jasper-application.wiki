@@ -98,7 +98,7 @@ There are three attribute binding:
 2. Bind as plain text (angularjs '@' binding). Specify `:text` after attribute name. For instance `attributes="heading:text"`.
 3. Bind as expression (angularjs '&' binding).  Specify `:expr` after attribute name. Uses for creating component event model. For instance `attributes="on-click:expr"`.
 
-#### propertues
+#### properties
 
 Properties is more efficient way to define component's external properties bindings.
 
