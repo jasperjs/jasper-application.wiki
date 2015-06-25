@@ -4,7 +4,9 @@
     * [templateFile](#templatefile) 
     * [type](#type) 
     * [ctrl](#ctor) 
-    * [attributes](#attributes) 
+    * [attributes (legacy)](#attributes) 
+    * [properties](#properties) 
+    * [events](#events) 
     * [transclude](#transclude) 
     * [require](#require) 
   * [Component's controller](#components-controller) 
@@ -64,7 +66,8 @@ Each component need to be configured. `_definition.json` contains a JSON configu
   "templateFile": "catalog-sets.html",
   "type": "component",
   "ctrl": "app.shop.components.CatalogSets",
-  "attributes": "category filters",
+  "properties": "category filters",
+  "events": "click update"
 
   /* other properties */
   
@@ -83,7 +86,7 @@ Specifies a type of jasper application parts. For components it always `componen
 
 Specifies a controller of the component. If undefined - component will without logic, just template.
 
-#### attributes
+#### attributes (legacy)
 
 Specifies component external interface (works over [AngularJS isolate scope bindings](https://docs.angularjs.org/guide/directive)). Attributes is a way to customize component properties.
 
@@ -94,6 +97,12 @@ There are three attribute binding:
 1. Bind as expression result (angularjs '=' binding) - by default. Expression passed to the attribute evaluates, and result of that will pased to component property.
 2. Bind as plain text (angularjs '@' binding). Specify `:text` after attribute name. For instance `attributes="heading:text"`.
 3. Bind as expression (angularjs '&' binding).  Specify `:expr` after attribute name. Uses for creating component event model. For instance `attributes="on-click:expr"`.
+
+#### propertues
+
+Properties is more efficient way to define component's external properties bindings.
+
+//TODO more info
 
 #### template
 
