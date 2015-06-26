@@ -100,9 +100,78 @@ There are three attribute binding:
 
 #### properties
 
-Properties is more efficient way to define component's external properties bindings.
+Properties is more efficient way to define component's external properties bindings. This property may be a space separated string or an array with properties names. You can pass this properties in a 2 way:
 
-//TODO more info
+- Specify attribute name to bind the text in attribute;
+- Specify attribute name as `bind-{name}' to bind an expression.
+
+For instance, you have an a component MyButton with property `color`:
+
+``` typescript
+module controls {
+    export class MyButton {
+       color: string;
+       text: string;
+       // other props
+    }
+}
+```
+
+And definition:
+
+``` json
+{
+    "ctrl": "controls.MyButton",
+    "properties": "color text",
+    "templateFile": "my-button.html"
+}
+```
+
+Now you can pass this properties like:
+
+``` html
+<my-button color="red" bind-text="vm.buttonText"></my-button>
+```
+
+In this case property color will be binded as `red` string, and property `text` will has value of `vm.buttonText`.
+
+#### events
+
+Using this property you can define component's external events. This property may be a space separated string or an array with event names. After define an event you can use it with `on-{event}` attribute:
+
+``` json
+{
+    "ctrl": "controls.MyButton",
+    "properties": "color text",
+    "events": "click mousedown",
+    "templateFile": "my-button.html"
+}
+```
+
+Usage:
+
+``` html
+<my-button on-click="vm.submit()" on-mousedown="vm.mousedown($event)" color="red" bind-text="vm.buttonText"></my-button>
+```
+
+Jasper will pass to component's controller an special object `EventEmitter`. Inside MyButton you can use it to emit an event:
+
+``` typescript
+module controls {
+    export class MyButton {
+       // events:
+       click: jasper.core.IEventEmitter;
+       mousedown: jasper.core.IEventEmitter;
+       // other props
+       
+       propagateMouseDown(e) {
+           this.mousedown.next(e);
+       }
+    }
+}
+```
+
+Parameter in the `next` function will be allowed as `$event` (see sample above).
 
 #### template
 
