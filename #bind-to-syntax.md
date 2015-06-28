@@ -1,5 +1,7 @@
 #bind-to syntax
 
+**This is an experimental api.**
+
 Attribute `#bind-to` applied to the component's element allows you to retreive component instance in the host component.
 
 For instance your application has two components: `parent-cmp` and `child-cmp`
