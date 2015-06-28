@@ -10,4 +10,5 @@
 * [[Debugging application]]
 * [[Testing application]]
 * [[Packaging application]]
+* [[#bindTo syntax]]
 * [[Roadmap]]
