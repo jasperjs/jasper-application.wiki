@@ -59,7 +59,17 @@ Specifies that this decorator require another component or decorator (almost Ang
 
 Default: true
 
+**Legacy api**. Please use `properties` instead.
+
 Specifies need to eval expression, passed to the decorator attribute. Result of the expression will passed to the 'link' function as 'value' parameter.
+
+### properties
+
+Properties for decorators works same as for components. Please see [[Components]] documentation.
+
+### events
+
+Events for decorators works same as for components. Please see [[Components]] documentation.
 
 ## Controller
 
