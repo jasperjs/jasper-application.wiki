@@ -16,9 +16,9 @@ Test example:
 
 ``` typescript
 module spa.tests {
-    describe('Page tests', () => {
+    describe('Home page', () => {
 
-        it('Test home page title', () => {
+        it('should has "home-page" title', () => {
             var page = new main.pages.HomePage();
             expect(page.name).toEqual('home-page');
         });
