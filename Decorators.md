@@ -35,6 +35,8 @@ Example:
 {
   "type": "decorator",
   "ctrl": "spa.core.decorators.SelectOnFocus"
+  "properties": "",
+  "events": "selected"
 
   /* other properties */
 
