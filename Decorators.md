@@ -34,7 +34,7 @@ Example:
 ``` json
 {
   "type": "decorator",
-  "ctrl": "spa.core.decorators.SelectOnFocus"
+  "ctrl": "spa.core.decorators.SelectOnFocus",
   "properties": "",
   "events": "selected"
 
