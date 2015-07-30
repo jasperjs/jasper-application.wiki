@@ -11,4 +11,5 @@
 * [[Testing application]]
 * [[Packaging application]]
 * [[#bindTo syntax]]
+* [[jDebug]]
 * [[Roadmap]]
