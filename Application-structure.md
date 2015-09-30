@@ -1,6 +1,6 @@
-Jasper is a tiny framework that wraps AngularJS to provide component based principle for creating rich javascript applications.
+Jasper is a tiny framework that wraps AngularJS to provide component approach for creating rich JavaScript applications.
 
-Jasper hides from your application following depricated AngularJS api:
+Jasper hides following deprecated AngularJS API:
 
 1. directive definition object
 2. $scope
@@ -8,9 +8,9 @@ Jasper hides from your application following depricated AngularJS api:
 4. jqLite
 5. modules
 
-Main Jasper application components are
+Jasper application consists of the following units:
 
-**Component** - custom HTML element, encapsulating own template and logic.
+**Component** - a custom HTML element that encapsulates its own template and behaviour.
 
 ``` html
 <my-button text="Press me" type="danger"></my-button>
@@ -18,7 +18,7 @@ Main Jasper application components are
 
 [[Read more about components|Components]]
 
-**Decorator component** - custom HTML attribute to add functionality to an existing HTML element. For instance it may be attribute that select text in 'input', when user focus the field:
+**Decorator component** - a custom HTML attribute that adds functionality to an HTML element. For instance, it may be an attribute that puts selection to the contents of an `input` element when it gains focus:
 
 ``` html
 <input type="text" select-on-focus />
@@ -26,11 +26,11 @@ Main Jasper application components are
 
 [[Read more about decorators|Decorators]]
 
-**Service** - class, that encapsulates some app logic. For instance, service may make server remove API call, or do some calculations
+**Service** - a class that encapsulates some application logic. For instance, a service may call remove APIs or do some calculations.
 
 [[Read more about services|Services]]
 
-**Filter** - AngularJS filters. Common usage - formatting values in the templates. For instance formatting number as price:
+**Filter** - an AngularJS filter. Filters are commonly used to format values in templates. For instance, formatting a number as price:
 
 ``` html
 <p>
@@ -39,10 +39,10 @@ Main Jasper application components are
 ```
 [[Read more about filters|Filters]]
 
-**Page** - represent an application page with own route and code-behind file. Page is a component. At the build time 'grunt-jasper' taks register page as component and route in JasperRouteProvider.
+**Page** - a component that represents an application page with its own route and a code-behind file. At the build time the `grunt-jasper` task registers a page as a component and adds a route to JasperRouteProvider.
 
 [[Read more about pages|Pages]]
 
-**Area** - is a subset of the components above, which can be loaded asynchronously due runtime. Areas allows you to split large javascript-application into parts and load them on demand.
+**Area** - a subset of the components listed above which can be loaded asynchronously at runtime. Areas are used to split large applications into parts and load them on demand.
 
 [[Read more about areas|Areas]]
