@@ -1,8 +1,8 @@
-*Areas* allows you to separate your large javascript application into parts, that can be async loaded at runtime (see [[Packaging application]] for more details). Due package process, task split all javascript code into seperate js-files (one file per area).
+**Areas** are used to split large applications into parts that can be loaded asynchronously at runtime (see [[Packaging application]] for more details). During the packaging process all JavaScript code is split into separate JavaScript files (one file per area).
 
-Each area should represent single feature/functionality of the application.
+Each area should represent a single feature (functionality) of the application.
 
-To create new area type
+To create a new area type:
 
 ``` shell
 yo jasper:area <AREANAME>
@@ -14,11 +14,11 @@ For instance:
 yo jasper:area profiles
 ```
 
-This command create an area in your `app` folder. In the project tree, area - is just a folder with `_area.json` configuration file. Area can contains different parts of jasper application: [[components]], [[decorators]], [[services]] etc. All components placed in this folder - mark as a part of this area.
+A new area will be created in the `app` folder. In the project tree an area is represented as a folder with the `_area.json` configuration file. An area can contain different parts of Jasper application: [[components]], [[decorators]], [[services]] etc. All components placed in this folder are treated as parts of this area.
 
 ## Area configuration
 
-`_area.json` specifies some area properties:
+The following properties are specified in the `_area.json` file:
 
 ``` json
 {
@@ -28,34 +28,35 @@ This command create an area in your `app` folder. In the project tree, area - is
 ```
 
 ### name
-
 **Type**: String
 
-Specify area name. If undefined - area name is a parent folder name.
+Specifies the area's name. If undefined, the area's name is the same as the parent folder name.
 
 ### dependencies
 **Type**: String[]
 
-Areas can have a relationship between other areas. This property specifies an array of other area names, which should be loaded before this area. 
+Areas may depend on other areas. This property specifies an array of names of other areas which should be loaded before this area.
 
-For instance, if you are using `ServiceA` (from `AreaA`) as dependency of `ServiceB` (from `AreaB`) - you need to mark dependencies as `[ "AreaA" ]` of `AreaB` in `_area.json` configuration file, because to create ServiceB instance Jasper need to ensure, that AreaA (with ServiceA) allready loaded.
+For instance, if `ServiceA` (from `AreaA`) is a dependency of `ServiceB` (from `AreaB`) you need to specify `["AreaA"]` as the dependencies in `_area.json` of `AreaB`, because Jasper needs to ensure that AreaA (with ServiceA) is already loaded before creating an instance of ServiceB.
 
-Specify empty array if your area has no depedencies of other areas.
+Specify an empty array if an area is not dependent on other areas.
 
 ### scripts
 
 **Type**: String[]
+
 **Default value**: []
 
-Array of additional scripts, which must be included to the area
+Specifies an array of additional scripts which must be loaded during area initialization.
 
 ### bootstrap
 
 **Type**: Boolean
+
 **Default value**: false
 
-Specify that area's scripts and template must be placed to bootstrap script (_base.min.js) during [[packaging  process|Packaging application]]
+Specifies whether an area's scripts and template must be placed to bootstrap script (`_base.min.js`) during [[packaging process|Packaging application]].
 
 ## Areas in application
 
-TODO
+`TODO`
